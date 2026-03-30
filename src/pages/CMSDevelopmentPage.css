@@ -1,0 +1,191 @@
+.cms-premium-page {
+    font-family: 'Outfit', sans-serif;
+    color: #e2e8f0;
+    background-color: #020617;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background Blobs */
+.blob {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(249, 115, 22, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+    animation: float-blob 20s infinite alternate;
+}
+
+.blob-1 { top: -10%; right: -10%; }
+.blob-2 { bottom: 20%; left: -5%; animation-delay: -5s; }
+
+@keyframes float-blob {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(50px, 100px) scale(1.1); }
+}
+
+.text-orange { color: #f97316 !important; }
+.text-gradient {
+    background: linear-gradient(135deg, #fff 0%, #f97316 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Custom Badge */
+.custom-badge {
+    background: rgba(249, 115, 22, 0.15);
+    color: #f97316;
+    padding: 8px 18px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    display: inline-block;
+    border: 1px solid rgba(249, 115, 22, 0.3);
+}
+
+/* Hero Section */
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+.max-800 { max-width: 800px; }
+
+/* Glass Card */
+.glass-card {
+    background: rgba(30, 41, 59, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 40px;
+    height: 100%;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.glass-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    border-color: rgba(249, 115, 22, 0.4);
+    box-shadow: 0 25px 50px -12px rgba(249, 115, 22, 0.2);
+    background: rgba(30, 41, 59, 0.6);
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(249, 115, 22, 0.3);
+}
+
+/* Hex Icons */
+.hex-container {
+    width: 90px;
+    height: 90px;
+    background-color: rgba(30, 41, 59, 0.8);
+    clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(249, 115, 22, 0.2);
+}
+
+.hex-container:hover {
+    transform: scale(1.1);
+    background-color: #f97316;
+    border-color: #fff;
+}
+
+.hex-container img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* BENTO GRID */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(150px, auto);
+    gap: 24px;
+}
+
+.bento-item {
+    background: rgba(30, 41, 59, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.bento-item-large {
+    grid-column: span 2;
+    grid-row: span 2;
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.8) 100%);
+}
+
+.bento-item:hover {
+    background: rgba(249, 115, 22, 0.05);
+    border-color: rgba(249, 115, 22, 0.3);
+}
+
+.bento-item i {
+    color: #f97316;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Contact CTA */
+.cta-box {
+    background: #020617;
+    border-radius: 30px;
+    padding: 60px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(249, 115, 22, 0.2);
+}
+
+.btn-premium {
+    background: #f97316;
+    color: #fff;
+    padding: 16px 40px;
+    border-radius: 100px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 10px 20px rgba(249, 115, 22, 0.3);
+}
+
+.btn-premium:hover {
+    background: #ea580c;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(249, 115, 22, 0.4);
+    color: #fff;
+}
+
+@media (max-width: 991px) {
+    .bento-grid { grid-template-columns: 1fr; }
+    .bento-item-large { grid-column: span 1; grid-row: span 1; }
+    .hero-content h1 { font-size: 2.8rem; }
+    .cta-box { padding: 40px 20px; }
+}

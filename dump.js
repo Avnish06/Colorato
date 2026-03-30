@@ -1,0 +1,1 @@
+(async() => { const puppeteer = require('puppeteer'); const browser = await puppeteer.launch(); const page = await browser.newPage(); await page.goto('http://localhost:3000'); const html = await page.('.composition-wrapper', el => el.innerHTML); console.log(html); await browser.close(); })();

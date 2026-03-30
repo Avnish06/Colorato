@@ -1,0 +1,162 @@
+/* Premium Dark Theme for Admin Panel */
+:root {
+    --admin-bg: #0f172a;
+    --admin-sidebar-bg: #1e293b;
+    --admin-card-bg: #1e293b;
+    --admin-text-primary: #f8fafc;
+    --admin-text-secondary: #94a3b8;
+    --admin-accent: #3b82f6;
+    --admin-accent-hover: #2563eb;
+    --admin-border: #334155;
+    --admin-input-bg: #0f172a;
+    --admin-success: #10b981;
+    --admin-danger: #ef4444;
+}
+
+body {
+    background-color: var(--admin-bg);
+    color: var(--admin-text-primary);
+}
+
+.admin_wrapper {
+    min-height: 100vh;
+    background-color: var(--admin-bg);
+}
+
+.admin_sidebar {
+    background-color: var(--admin-sidebar-bg) !important;
+    border-right: 1px solid var(--admin-border);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.admin_sidebar .nav-link {
+    font-size: 15px;
+    margin-bottom: 5px;
+    color: var(--admin-text-secondary);
+}
+
+.admin_sidebar .nav-link.active {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+    color: var(--admin-accent) !important;
+    border-right: 3px solid var(--admin-accent);
+}
+
+.admin_sidebar .nav-link:hover:not(.active) {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--admin-text-primary) !important;
+}
+
+.admin_main_content {
+    overflow-y: auto;
+    background-color: var(--admin-bg);
+}
+
+.admin_header {
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background-color: var(--admin-sidebar-bg) !important;
+    border-bottom: 1px solid var(--admin-border) !important;
+}
+
+.admin_card {
+    background-color: var(--admin-card-bg) !important;
+    border: 1px solid var(--admin-border) !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+}
+
+.admin_card .text-dark {
+    color: var(--admin-text-primary) !important;
+}
+
+.admin_input {
+    background-color: var(--admin-input-bg) !important;
+    color: var(--admin-text-primary) !important;
+    border: 1px solid var(--admin-border) !important;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.admin_input:focus {
+    border-color: var(--admin-accent) !important;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25) !important;
+}
+
+.admin_input::placeholder {
+    color: var(--admin-text-secondary);
+}
+
+/* Fixes for table in dark mode */
+.table {
+    color: var(--admin-text-primary);
+    border-color: var(--admin-border);
+}
+
+.table-light, .table thead th {
+    background-color: var(--admin-bg) !important;
+    color: var(--admin-text-secondary) !important;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.table tbody tr td {
+    border-bottom: 1px solid var(--admin-border);
+    background-color: var(--admin-card-bg);
+}
+
+.table-hover tbody tr:hover td {
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* Fix text colors */
+.text-muted {
+    color: var(--admin-text-secondary) !important;
+}
+
+.bg-light {
+    background-color: var(--admin-sidebar-bg) !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--admin-accent);
+    border-color: var(--admin-accent);
+}
+
+.btn-primary:hover {
+    background-color: var(--admin-accent-hover);
+    border-color: var(--admin-accent-hover);
+}
+
+.btn-light {
+    background-color: var(--admin-input-bg);
+    color: var(--admin-text-primary);
+    border: 1px solid var(--admin-border);
+}
+
+.btn-light:hover {
+    background-color: var(--admin-border);
+    color: var(--admin-text-primary);
+}
+
+/* Login Page specific */
+.admin_login_wrap {
+    background-color: var(--admin-bg) !important;
+}
+
+.admin_login_wrap .card {
+    background-color: var(--admin-sidebar-bg) !important;
+    border: 1px solid var(--admin-border) !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3) !important;
+}
+
+@media (max-width: 991px) {
+    .admin_sidebar {
+        width: 80px !important;
+    }
+    .admin_sidebar .fw-medium, .admin_sidebar h1 {
+        display: none;
+    }
+}

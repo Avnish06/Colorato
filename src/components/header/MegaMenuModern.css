@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Hatbaliya Master Mind Style Header */
+
+.master_mind_header {
+    background: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.master_mind_header.header_sticky {
+    position: fixed;
+    background: transparent;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.header_bottom {
+    display: flex;
+    align-items: center;
+    height: 60px; /* Strictly 25% less than the original 80px */
+    background: linear-gradient(90deg, #ed022a 0%, #ff5e00 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: none;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+}
+
+.header_main_wrapper {
+    width: 100%;
+    padding: 0 20px;
+}
+
+/* LEFT SIDE: LOGO */
+.logo_section {
+    position: relative;
+    z-index: 2;
+    background: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.nav_section {
+    background: transparent !important; /* No more gradients */
+    position: relative;
+    margin-left: auto;
+    padding-left: 0 !important;
+}
+
+/* LOGO IMAGE */
+.logo_container_hero img {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%; /* Circle look for the hero logo */
+    border: 2px solid #0E50F2; /* Clean blue ring */
+    padding: 2px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(14, 80, 242, 0.15);
+    object-fit: contain;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo_container_hero img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(14, 80, 242, 0.3);
+}
+
+.brand_text_hero h4 {
+    color: #1a1a1a;
+    line-height: 1;
+    font-weight: 800 !important;
+    font-size: 20px !important;
+    margin-bottom: 0 !important;
+    letter-spacing: -0.5px;
+}
+
+.brand_text_hero .small {
+    color: #e4001c; /* Accent red */
+    letter-spacing: 2px;
+    display: block;
+    font-weight: 700;
+    font-size: 9px !important;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+/* NAV LINKS (WHITE ON GRADIENT BACKGROUND) */
+.nav_section .main_menu_list > li > a {
+    color: #ffffff !important; /* White text */
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 18px 15px !important; /* Adjusted to guarantee 60px or less height */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav_section .main_menu_list > li > a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 18px;
+    width: 0%;
+    height: 3px;
+    background: #ffffff; /* White underline on hover */
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 3px 3px 0 0;
+}
+
+.nav_section .main_menu_list > li:hover > a {
+    color: #ffffff !important; /* Keep white on hover */
+    opacity: 0.9;
+}
+
+.nav_section .main_menu_list > li:hover > a::before {
+    width: calc(100% - 36px);
+}
+
+/* REGISTER NOW BUTTON (WHITE PILL) */
+.btn_register_hero {
+    background: #ffffff !important;
+    color: #e4001c !important; /* Red text */
+    font-weight: 800 !important;
+    padding: 10px 24px !important; /* Shorter header, smaller button */
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    font-size: 13px !important;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    border: 2px solid transparent;
+}
+
+.btn_register_hero:hover {
+    transform: translateY(-2px);
+    background: #f8f9fa !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* DROPDOWN LOGIC (WHITE BACKGROUND FOR MENUS) */
+.nav_section .main_menu_list > li.dropdown {
+    position: relative;
+}
+
+.nav_section .main_menu_list > li.dropdown:hover > .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+.nav_section .dropdown-menu {
+    background: rgba(255, 255, 255, 0.98) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15) !important;
+    padding: 15px 0 !important;
+    min-width: 250px !important;
+    display: block; /* Use opacity/visibility for transition, block for presence */
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transform: translateY(15px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1000;
+}
+
+/* BRIDGE TO PREVENT DROPDOWN DISAPPEARING ON HOVER GAP */
+.nav_section .main_menu_list > li.dropdown::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: transparent;
+    z-index: 999;
+}
+
+.nav_section .dropdown-menu li a {
+    color: #444 !important;
+    padding: 12px 22px !important;
+    display: block !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    text-transform: none !important;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav_section .dropdown-menu li a:hover {
+    background: linear-gradient(90deg, rgba(228, 0, 28, 0.08) 0%, transparent 100%) !important;
+    color: #e4001c !important;
+    padding-left: 28px !important;
+}
+
+.nav_section .dropdown-menu li a:hover::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: #e4001c;
+}
+
+/* DROPDOWN INDICATOR */
+.nav_section .main_menu_list > li.dropdown > a::after {
+    content: '\25BE'; /* native small down triangle to avoid broken boxes */
+    font-family: inherit;
+    font-weight: 700;
+    margin-left: 8px;
+    font-size: 12px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.nav_section .main_menu_list > li.dropdown:hover > a::after {
+    transform: rotate(180deg);
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 991px) {
+    .nav_section {
+        clip-path: none !important;
+        margin-left: 0 !important;
+        padding-left: 20px !important;
+    }
+    .logo_section {
+        padding-right: 20px !important;
+    }
+    .main_menu {
+        display: none !important;
+    }
+}

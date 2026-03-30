@@ -1,0 +1,92 @@
+/* Custom UI Kit for UI Replication */
+
+.hover-translate-y {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    }
+}
+
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+.bg-primary-subtle {
+    background-color: rgba(232, 126, 69, 0.1) !important;
+}
+
+.text-primary {
+    color: #E87E45 !important;
+}
+
+.bg-primary {
+    background-color: #E87E45 !important;
+}
+
+.btn-primary {
+    background-color: #E87E45 !important;
+    border-color: #E87E45 !important;
+    &:hover {
+        background-color: #d16d3a !important;
+        border-color: #d16d3a !important;
+    }
+}
+
+.btn-outline-primary {
+    color: #E87E45 !important;
+    border-color: #E87E45 !important;
+    &:hover {
+        background-color: #E87E45 !important;
+        color: #fff !important;
+    }
+}
+
+.hero_section {
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.hero_image_container {
+    z-index: 1;
+    .floating_badge {
+        z-index: 2;
+        transition: all 0.5s ease;
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
+.marquee_text {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.service_card {
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.site_footer {
+    background-color: #0B1120 !important;
+    color: rgba(255,255,255,0.7);
+    
+    .footer_info_title {
+        color: #fff !important;
+        margin-bottom: 25px;
+        font-weight: 700;
+    }
+    
+    .icon_list_text {
+        color: rgba(255,255,255,0.7);
+        &:hover {
+            color: #E87E45 !important;
+        }
+    }
+    
+    .footer_bottom {
+        border-top: 1px solid rgba(255,255,255,0.05);
+        background-color: #0B1120 !important;
+        padding: 20px 0;
+    }
+}

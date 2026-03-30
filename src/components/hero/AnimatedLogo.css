@@ -1,0 +1,285 @@
+/* ============================================
+   AnimatedLogo Component Styles
+   Central hero card with logo + rings + particles
+   ============================================ */
+
+.animated-logo-card {
+    width: 100%;
+    min-height: 480px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    border-radius: 24px;
+    overflow: visible;
+    padding-top: 5px;
+}
+
+/* ---- Rotating orbital rings ---- */
+.logo-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: ringRotate 8s linear infinite;
+    pointer-events: none;
+}
+
+.logo-ring-outer {
+    width: 320px;
+    height: 320px;
+    border-color: rgba(14, 80, 242, 0.18);
+    border-top-color: #0E50F2;
+    animation-duration: 10s;
+}
+
+.logo-ring-mid {
+    width: 240px;
+    height: 240px;
+    border-color: rgba(251, 121, 41, 0.15);
+    border-bottom-color: #FB7929;
+    animation-duration: 7s;
+    animation-direction: reverse;
+}
+
+@keyframes ringRotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* Dots on the rings */
+.ring-dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #0E50F2;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 8px rgba(14, 80, 242, 0.8);
+}
+
+.ring-dot-2 {
+    top: auto;
+    bottom: -5px;
+    background: #0E50F2;
+}
+
+.ring-dot-3 {
+    top: 50%;
+    left: -5px;
+    transform: translateY(-50%);
+    background: rgba(14, 80, 242, 0.5);
+    width: 7px;
+    height: 7px;
+}
+
+.ring-dot-secondary {
+    background: #FB7929;
+    box-shadow: 0 0 8px rgba(251, 121, 41, 0.8);
+}
+
+.ring-dot-s2 {
+    top: auto;
+    bottom: -5px;
+}
+
+/* ---- Glow orb ---- */
+.logo-glow-orb {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(14, 80, 242, 0.15) 0%, rgba(14, 80, 242, 0.05) 60%, transparent 100%);
+    animation: glowPulse 3s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes glowPulse {
+    0%, 100% { transform: scale(1);   opacity: 0.8; }
+    50%       { transform: scale(1.2); opacity: 1;   }
+}
+
+/* ---- Inner card ---- */
+.logo-inner-card {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(135deg, #0d1b3e 0%, #0a1628 60%, #0d1b3e 100%);
+    border: 1.5px solid rgba(14, 80, 242, 0.6);
+    border-radius: 20px;
+    padding: 40px 50px;
+    text-align: center;
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    animation: cardFloat 4s ease-in-out infinite, neonPulse 3s ease-in-out infinite;
+    overflow: hidden;
+    min-width: 400px;
+    transition: all 0.4s ease;
+}
+
+.logo-inner-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%; right: 0; bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(14, 80, 242, 0.06), transparent);
+    animation: shimmer 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes shimmer {
+    0%   { left: -100%; }
+    100% { left: 200%; }
+}
+
+@keyframes cardFloat {
+    0%, 100% { transform: translateY(0px);   }
+    50%       { transform: translateY(-10px); }
+}
+
+/* ---- Hexagonal decorative bg inside card ---- */
+.logo-hex-bg {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    width: 120px;
+    height: 120px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, rgba(14, 80, 242, 0.2), rgba(251, 121, 41, 0.2));
+    border: 1px solid rgba(14, 80, 242, 0.3);
+    transform: rotate(30deg);
+    animation: hexRotate 12s linear infinite;
+    pointer-events: none;
+    box-shadow: 0 0 30px rgba(14, 80, 242, 0.2);
+}
+
+@keyframes hexRotate {
+    from { transform: rotate(30deg);  }
+    to   { transform: rotate(390deg); }
+}
+
+/* ---- Image logo ---- */
+.logo-image-main {
+    display: block;
+    margin: 0 auto 24px;
+    max-width: 250px;
+    max-height: 250px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 
+        0 0 40px rgba(14, 80, 242, 0.6),
+        0 0 80px rgba(14, 80, 242, 0.3),
+        0 20px 40px rgba(0, 0, 0, 0.5);
+    filter: brightness(1.1);
+    animation: logoBreath 3.5s ease-in-out infinite;
+    position: relative;
+    z-index: 3;
+    transition: all 0.3s ease;
+}
+
+@keyframes logoBreath {
+    0%, 100% { 
+        transform: scale(1) translateY(0);
+        box-shadow: 
+            0 0 40px rgba(14, 80, 242, 0.5),
+            0 0 70px rgba(14, 80, 242, 0.2),
+            0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+    50% { 
+        transform: scale(1.05) translateY(-10px);
+        box-shadow: 
+            0 0 60px rgba(14, 80, 242, 0.8),
+            0 0 100px rgba(14, 80, 242, 0.4),
+            0 25px 50px rgba(0, 0, 0, 0.6);
+    }
+}
+
+/* ---- Tagline ---- */
+.logo-tagline {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+    font-weight: 500;
+}
+
+/* ---- Tech badges ---- */
+.logo-tech-badges {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tech-badge {
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(14, 80, 242, 0.5);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 5px 14px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    animation: badgePop 0.5s ease backwards;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.tech-badge:hover {
+    background: #f97316;
+    border-color: #fff;
+    color: #fff;
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(249, 115, 22, 0.4);
+}
+
+.tech-badge:hover {
+    background: rgba(14, 80, 242, 0.25);
+    border-color: #0E50F2;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.tech-badge:nth-child(1) { animation-delay: 0.1s; }
+.tech-badge:nth-child(2) { animation-delay: 0.2s; }
+.tech-badge:nth-child(3) { animation-delay: 0.3s; }
+.tech-badge:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes badgePop {
+    from { transform: scale(0); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}
+
+/* ---- Floating particles ---- */
+.logo-particle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: particleFloat linear infinite;
+}
+
+.p1 { width: 6px;  height: 6px;  background: #0E50F2;  top: 20%;  left: 10%;  animation-duration: 6s;  animation-delay: 0s;  opacity: 0.7; }
+.p2 { width: 4px;  height: 4px;  background: #FB7929;  top: 60%;  left: 5%;   animation-duration: 8s;  animation-delay: 1s;  opacity: 0.6; }
+.p3 { width: 8px;  height: 8px;  background: #0E50F2;  top: 80%;  left: 80%;  animation-duration: 7s;  animation-delay: 0.5s; opacity: 0.5; }
+.p4 { width: 5px;  height: 5px;  background: #fff;     top: 15%;  left: 85%;  animation-duration: 9s;  animation-delay: 2s;  opacity: 0.3; }
+.p5 { width: 6px;  height: 6px;  background: #FB7929;  top: 40%;  left: 92%;  animation-duration: 5s;  animation-delay: 1.5s; opacity: 0.6; }
+.p6 { width: 4px;  height: 4px;  background: #0E50F2;  top: 75%;  left: 15%;  animation-duration: 10s; animation-delay: 3s;  opacity: 0.5; }
+
+@keyframes neonPulse {
+    0%, 100% { border-color: rgba(14, 80, 242, 0.6); box-shadow: 0 0 20px rgba(14, 80, 242, 0.3); }
+    50%       { border-color: rgba(249, 115, 22, 0.8); box-shadow: 0 0 30px rgba(249, 115, 22, 0.4); }
+}
+
+@keyframes particleFloat {
+    0%   { transform: translateY(0)   rotate(0deg);   opacity: 1;   }
+    100% { transform: translateY(-40px) rotate(360deg); opacity: 0; }
+}
