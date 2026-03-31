@@ -18,7 +18,7 @@ const Hero = () => {
     useEffect(() => {
         const fetchHero = async () => {
             try {
-                const { data } = await fetch('http://localhost:5000/api/settings').then(res => res.json());
+                const { data } = await fetch('/api/settings').then(res => res.json());
                 if (data && data.hero) {
                     setDynamicHero(data.hero);
                 }
@@ -51,19 +51,19 @@ const Hero = () => {
                                     dynamicHero.heading.split(',').map((part, i) => (
                                         <React.Fragment key={i}>
                                             {part}
-                                            {i === 0 && <br />}
+                                            {i === 0 && ' '}
                                         </React.Fragment>
                                     ))
                                 ) : (
-                                    <>Innovating Tomorrow with <br /></>
+                                    <>Innovating Tomorrow with </>
                                 )}
                                 <span className="text-gradient dynamic-text-switch">
                                     {words[wordIndex]},
                                 </span> <br />
                                 IT Solutions.
                             </h1>
-                            <p className="lead mb-5 text-muted hero-fade-up" style={{ animationDelay: '0.2s' }}>
-                                {dynamicHero?.description || 'From custom software to powerful digital strategies — we help businesses thrive in the tech-driven world.'}
+                            <p className="lead mb-5 hero-fade-up" style={{ animationDelay: '0.2s', color: '#1B2155', fontWeight: '500', maxWidth: '700px' }}>
+                                Transforming Vision into Digital Reality.
                             </p>
                             <div className="btns_group d-flex gap-3 align-items-center">
                                 <Link className="btn btn-primary btn-lg px-4 py-3" to="/contact">

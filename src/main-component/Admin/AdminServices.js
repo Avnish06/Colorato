@@ -15,7 +15,7 @@ const AdminServices = () => {
         features: ''
     });
 
-    const apiUrl = 'http://localhost:5000/api/services';
+    const apiUrl = '/api/services';
 
     useEffect(() => {
         fetchServices();

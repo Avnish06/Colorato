@@ -498,11 +498,6 @@ const Header2 = (props) => {
                                                 <li><Link onClick={ClickHandler} to="/">Careers <small className="badge bg-danger-subtle text-danger">We’re Hiring</small></Link></li>
                                             </ul>
                                         </li>
-                                        <li className="success-story-nav">
-                                            <Link onClick={ClickHandler} to="/success-story" className="success-story-link">
-                                                Success Story <span className="nav-badge-pulse">HOT</span>
-                                            </Link>
-                                        </li>
                                         <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
                                     </ul>
                                 </div>

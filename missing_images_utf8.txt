@@ -1,0 +1,6 @@
+﻿Checking 130 files
+MISSING: ../../images/icon/c_01.svg (in c:\Users\Lenovo\Downloads\Hatbaliya\techco\src\components\FunFact\FunFact.js)
+MISSING: ../../images/icon/c_02.svg (in c:\Users\Lenovo\Downloads\Hatbaliya\techco\src\components\FunFact\FunFact.js)
+MISSING: ../../images/icon/c_03.svg (in c:\Users\Lenovo\Downloads\Hatbaliya\techco\src\components\FunFact\FunFact.js)
+MISSING: ../../images/icon/c_04.svg (in c:\Users\Lenovo\Downloads\Hatbaliya\techco\src\components\FunFact\FunFact.js)
+MISSING: ../../images/bg/counter_bg.jpg (in c:\Users\Lenovo\Downloads\Hatbaliya\techco\src\components\FunFact\FunFact.js)

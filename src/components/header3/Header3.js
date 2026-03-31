@@ -74,10 +74,10 @@ const Header3 = (props) => {
                                             <Link onClick={ClickHandler} className="nav-link" to="/" id="company_submenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                                 Company
                                             </Link>
-                                            <div className="dropdown-menu mega_menu_wrapper" aria-labelledby="company_submenu">
-                                                <div className="container">
-                                                    <div className="row">
-                                                        <div className="col-lg-9">
+                                            <div className="dropdown-menu mega_menu_wrapper" aria-labelledby="company_submenu" style={{ minHeight: 'calc(100vh - 100px)' }}>
+                                                <div className="container" style={{ display: 'flex', flexDirection: 'column' }}>
+                                                    <div className="row" style={{ flex: 1 }}>
+                                                        <div className="col-lg-9" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                                                             <div className="megamenu_pages_wrapper mb-5">
                                                                 <div className="row">
                                                                     <div className="col-lg-3 col-md-6">
@@ -231,7 +231,7 @@ const Header3 = (props) => {
                                                                 </li>
                                                             </ul>
                                                         </div>
-                                                        <div className="col-lg-3">
+                                                        <div className="col-lg-3" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                                                             <div className="site_author bg-primary">
                                                                 <div className="author_box">
                                                                     <div className="author_image bg-light">
@@ -267,9 +267,9 @@ const Header3 = (props) => {
                                             <Link onClick={ClickHandler} className="nav-link" to="/" id="services_submenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                                 Services
                                             </Link>
-                                            <div className="dropdown-menu mega_menu_wrapper p-0" aria-labelledby="services_submenu">
-                                                <div className="container">
-                                                    <div className="row justify-content-lg-between">
+                                            <div className="dropdown-menu mega_menu_wrapper p-0" aria-labelledby="services_submenu" style={{ minHeight: 'calc(100vh - 100px)' }}>
+                                                <div className="container" style={{ display: 'flex', flexDirection: 'column' }}>
+                                                    <div className="row justify-content-lg-between" style={{ flex: 1, alignItems: 'center' }}>
                                                         <div className="col-lg-8">
                                                             <div className="row">
                                                                 <div className="col-lg-4">
@@ -495,11 +495,6 @@ const Header3 = (props) => {
                                                 <li><Link onClick={ClickHandler} to="/contact">Help Center</Link></li>
                                                 <li><Link onClick={ClickHandler} to="/">Careers <small className="badge bg-danger-subtle text-danger">We’re Hiring</small></Link></li>
                                             </ul>
-                                        </li>
-                                        <li className="success-story-nav">
-                                            <Link onClick={ClickHandler} to="/success-story" className="success-story-link">
-                                                Success Story <span className="nav-badge-pulse">HOT</span>
-                                            </Link>
                                         </li>
                                         <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
                                     </ul>

@@ -30,7 +30,7 @@ const ContactSection = (props) => {
                                 <i className="fa-solid fa-envelope"></i>
                             </div>
                             <h3 className="iconbox_title_premium">Email</h3>
-                            <p className="text-muted mb-0 small">support@coloratoglobal.com</p>
+                            <p className="text-muted mb-0 small">hello@coloratoglobal.com</p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6">

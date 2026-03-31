@@ -11,6 +11,7 @@ const AdminSidebar = () => {
         { name: 'Portfolio', icon: 'fa-images', path: '/admin/portfolio' },
         { name: 'Team', icon: 'fa-users', path: '/admin/team' },
         { name: 'Testimonials', icon: 'fa-quote-left', path: '/admin/testimonials' },
+        { name: 'Blogs', icon: 'fa-newspaper', path: '/admin/blogs' },
         { name: 'Settings', icon: 'fa-sliders', path: '/admin/settings' },
     ];
 

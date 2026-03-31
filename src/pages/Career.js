@@ -25,7 +25,7 @@ const CareersPage = () => {
     e.preventDefault();
     setLoading(true);
     try {
-      await axios.post('http://localhost:5000/api/career', formData);
+      await axios.post('/api/career', formData);
       toast.success('Application submitted successfully!');
       setFormData({
         name: '',

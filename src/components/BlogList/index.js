@@ -30,72 +30,9 @@ const BlogList = (props) => {
     return (
         <section className="blog_section section_space bg-light">
             <div className="container">
-                <div className="blog_onecol_carousel overflow-hidden">
-                    <div className="swiper-wrapper">
-                        <Swiper
-                            modules={[Navigation]}
-                            spaceBetween={50}
-                            slidesPerView={1}
-                            loop={true}
-                            speed={1800}
-                            parallax={true}
-                            ref={swiperRef}
-                            onBeforeInit={(swiper) => {
-                                swiperRef.current = swiper;
-                            }}
-                        >
-                            {blogs.slice(0, 3).map((blog, Bitem) => (
-                                <SwiperSlide key={Bitem}>
-                                    <div className="blog_post_block content_over_layout">
-                                        <div className="blog_post_image">
-                                            <Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`} className="image_wrap">
-                                                <img src={blog.screens} alt={blog.title} />
-                                            </Link>
-                                        </div>
-                                        <div className="blog_post_content">
-                                            <div className="post_meta_wrap">
-                                                <ul className="category_btns_group unordered_list">
-                                                    <li><Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`}>Branding</Link></li>
-                                                    <li><Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`}>UI/UX</Link></li>
-                                                </ul>
-                                                <ul className="post_meta unordered_list">
-                                                    <li>
-                                                        <Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`}>
-                                                            <i className="fa-regular fa-calendar-days"></i> {blog.create_at}
-                                                        </Link>
-                                                    </li>
-                                                    <li>
-                                                        <Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`}><i className="fa-regular fa-comment-lines"></i> 24</Link>
-                                                    </li>
-                                                </ul>
-                                            </div>
-                                            <h3 className="blog_post_title">
-                                                <Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`}>
-                                                    {blog.title}
-                                                </Link>
-                                            </h3>
-                                            <p className="mb-0">
-                                                Embark on an enlightening journey through the realm of IT solutions as we delve into the latest technological advancements shaping the digital landscape.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                            ))}
-                        </Swiper>
-
-                    </div>
-                    <button ref={prevRef} className="b1cc-swiper-button-prev" type="button" style={{ backgroundImage: `url(${arrow})` }}>
-                        <i className="fa-solid fa-angles-left"></i>
-                    </button>
-                    <button ref={nextRef} className="b1cc-swiper-button-next" type="button" style={{ backgroundImage: `url(${arrow2})` }}>
-                        <i className="fa-solid fa-angles-right"></i>
-                    </button>
-                    <div className="b1cc-swiper-pagination p-0"></div>
-                </div>
-
                 <div className="section_space pb-0">
                     <div className="row">
-                        {blogs.slice(3, 9).map((blog, Bitem) => (
+                        {blogs.slice(0, 9).map((blog, Bitem) => (
                             <div className="col-lg-4 col-md-6 mb-4" key={Bitem}>
                                 <div className="blog_post_block grid_layout">
                                     <div className="blog_post_image">
@@ -122,12 +59,8 @@ const BlogList = (props) => {
                                             </Link>
                                         </h3>
                                         <p className="description_text">
-                                            {blog.description.substring(0, 100)}...
+                                            {blog.description}
                                         </p>
-                                        <Link onClick={ClickHandler} to={`/blog-single/${blog.slug}`} className="btn btn-orange-rounded">
-                                            <span>Read More</span>
-                                            <i className="fa-solid fa-arrow-right ms-2"></i>
-                                        </Link>
                                     </div>
                                 </div>
                             </div>

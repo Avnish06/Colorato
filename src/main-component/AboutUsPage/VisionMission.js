@@ -1,4 +1,5 @@
 import React from 'react';
+import visionImg from '../../images/about/about_image_1.webp';
 
 const VisionMission = () => {
     return (
@@ -8,7 +9,7 @@ const VisionMission = () => {
                     <div className="col-lg-6">
                         <div className="about_image_vid_box position-relative pe-lg-5">
                             <div className="image_1">
-                                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80" alt="Indian Vision" className="rounded-4 shadow-lg w-100 object-fit-cover" />
+                                <img src={visionImg} alt="Indian Vision" className="rounded-4 shadow-lg w-100 object-fit-cover" />
                             </div>
                             {/* Removed the 10+ years badge as it's an unwilling box */}
                         </div>

@@ -1,0 +1,152 @@
+.team-page-wrapper, .about-page-wrapper {
+    background-color: #0b1120 !important;
+    color: #cbd5e1 !important;
+}
+
+.intro_about_section {
+    background: linear-gradient(180deg, #0f172a 0%, #0b1120 100%) !important;
+    position: relative;
+}
+
+.image_wrap img {
+    transition: all 0.5s ease !important;
+    border-radius: 20px !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+.image_wrap:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(15, 23, 42, 0.4) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.image_wrap img:hover {
+    transform: translateY(-10px) scale(1.02) !important;
+    box-shadow: 0 30px 60px rgba(56, 189, 248, 0.15) !important;
+}
+
+.heading_focus_text {
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #94a3b8 !important;
+}
+
+.badge.bg-primary-subtle {
+    background: rgba(56, 189, 248, 0.15) !important;
+    color: #38bdf8 !important;
+    border: 1px solid rgba(56, 189, 248, 0.3) !important;
+    padding: 8px 20px !important;
+    font-size: 14px;
+}
+
+.heading_text {
+    color: #ffffff !important;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    line-height: 1.2;
+}
+
+.heading_text .text-primary {
+    background: linear-gradient(90deg, #38bdf8, #818cf8) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+.founder_message_section {
+    background: transparent !important;
+    position: relative;
+}
+
+.founder_message_section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: radial-gradient(circle at right top, rgba(56, 189, 248, 0.05), transparent 60%);
+    pointer-events: none;
+}
+
+.founder_image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.founder_image img {
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    box-shadow: 0 30px 60px rgba(0,0,0, 0.5) !important;
+}
+
+.founder_image:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, #0b1120 0%, transparent 50%);
+    pointer-events: none;
+    border-radius: 20px;
+}
+
+.founder_image:hover img {
+    transform: scale(1.03) rotate(-1deg) !important;
+}
+
+.signature {
+    border-left: 4px solid #38bdf8 !important;
+    padding-left: 20px;
+    background: linear-gradient(90deg, rgba(30, 41, 59, 0.5) 0%, transparent 100%);
+    padding: 15px 15px 15px 20px;
+    border-radius: 0 10px 10px 0;
+}
+
+.heading_description {
+    font-size: 1.15rem !important;
+    color: #cbd5e1 !important;
+}
+
+/* Team Page Styles */
+.team-page-wrapper {
+    background-color: #0b1120 !important;
+}
+
+.team-showcase-card {
+    background: linear-gradient(145deg, #1e293b, #0f172a) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    animation: fadeInUp 0.8s forwards !important;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.showcase-name {
+    color: #ffffff !important;
+}
+
+.showcase-role {
+    color: #38bdf8 !important;
+}
+
+.showcase-bio {
+    color: #cbd5e1 !important;
+}
+
+.showcase-socials a {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #f8fafc !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.showcase-socials a:hover {
+    background: #38bdf8 !important;
+    color: #0f172a !important;
+}

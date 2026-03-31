@@ -1,5 +1,6 @@
 import React, { Fragment } from 'react';
 import Header from '../../components/header/Header';
+import AnnouncementTicker from '../../components/AnnouncementTicker/AnnouncementTicker';
 import Hero from '../../components/hero/hero';
 // import FeaturesSection from '../../components/FeaturesSection/FeaturesSection';
 import AboutPremium from '../../components/about/AboutPremium';

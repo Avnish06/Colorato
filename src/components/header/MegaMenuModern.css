@@ -1,246 +1,340 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
-/* Hatbaliya Master Mind Style Header */
+/* Colorato Global PREMIUM Header Styling — RECAP & STABILIZED */
 
 .master_mind_header {
     background: transparent;
-    position: absolute;
-    top: 0;
-    left: 0;
+    position: relative;
     width: 100%;
-    z-index: 999;
+    z-index: 1050;
     font-family: 'Outfit', sans-serif !important;
 }
 
-.master_mind_header.header_sticky {
-    position: fixed;
-    background: transparent;
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-}
-
-.header_bottom {
-    display: flex;
-    align-items: center;
-    height: 60px; /* Strictly 25% less than the original 80px */
-    background: linear-gradient(90deg, #ed022a 0%, #ff5e00 100%);
-    backdrop-filter: blur(10px);
-    border-bottom: none;
-    box-shadow: 0 4px 25px rgba(0,0,0,0.1);
-}
-
-.header_main_wrapper {
-    width: 100%;
-    padding: 0 20px;
-}
-
-/* LEFT SIDE: LOGO */
-.logo_section {
-    position: relative;
-    z-index: 2;
-    background: transparent;
-    display: flex;
-    align-items: center;
-}
-
-.nav_section {
-    background: transparent !important; /* No more gradients */
-    position: relative;
-    margin-left: auto;
-    padding-left: 0 !important;
-}
-
-/* LOGO IMAGE */
-.logo_container_hero img {
-    height: 45px;
-    width: 45px;
-    border-radius: 50%; /* Circle look for the hero logo */
-    border: 2px solid #0E50F2; /* Clean blue ring */
-    padding: 2px;
-    background: #fff;
-    box-shadow: 0 5px 15px rgba(14, 80, 242, 0.15);
-    object-fit: contain;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.logo_container_hero img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 8px 20px rgba(14, 80, 242, 0.3);
-}
-
-.brand_text_hero h4 {
-    color: #1a1a1a;
-    line-height: 1;
-    font-weight: 800 !important;
-    font-size: 20px !important;
-    margin-bottom: 0 !important;
-    letter-spacing: -0.5px;
-}
-
-.brand_text_hero .small {
-    color: #e4001c; /* Accent red */
-    letter-spacing: 2px;
-    display: block;
+/* TOP INFO BAR — MULTI-TONE SPECTRUM GRADIENT (CYAN-GREEN-LIME-ORANGE-RED-PINK) */
+.header_top {
+    background: linear-gradient(90deg, #d8acfc 0%, #7680ff 30%, #008be0 60%, #008778 80%, #007616 100%) !important;
+    color: #ffffff !important;
+    padding: 8px 0;
+    text-align: center;
+    font-size: 14px;
     font-weight: 700;
-    font-size: 9px !important;
-    text-transform: uppercase;
-    margin-top: 2px;
+    width: 100% !important;
+    letter-spacing: 0.5px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    min-height: 40px;
 }
 
-/* NAV LINKS (WHITE ON GRADIENT BACKGROUND) */
-.nav_section .main_menu_list > li > a {
-    color: #ffffff !important; /* White text */
-    font-weight: 600 !important;
-    font-size: 14px !important;
-    padding: 18px 15px !important; /* Adjusted to guarantee 60px or less height */
+/* MAIN HEADER AREA — THE WHITE REEL / PATTI */
+.header_bottom {
+    background: #ffffff !important;
+    min-height: 80px !important; 
+    display: flex !important;
+    align-items: center !important;
+    border-bottom: 2px solid rgba(0,0,0,0.02);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    margin: 0 !important; 
+    width: 100% !important; 
+}
+
+.header_bottom .container-fluid,
+.header_bottom .row {
+    width: 100%;
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* LOGO SECTION — CIRCULAR PREMIUM */
+.site_logo_circular {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 68px !important;
+    height: 68px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+    border: 3px solid transparent !important;
+    background-clip: padding-box !important;
+    box-shadow: 0 0 0 3px #1e90ff, 0 6px 20px rgba(30, 144, 255, 0.35) !important;
+    flex-shrink: 0;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.site_logo_circular:hover {
+    box-shadow: 0 0 0 3px #0e50f2, 0 8px 28px rgba(14, 80, 242, 0.5) !important;
+    transform: scale(1.05);
+}
+
+.site_logo_circular img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    padding: 0 !important;
+    display: block !important;
+    transform: scale(1.6) !important;
+}
+
+.hiring_badge_main {
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    background: #FEF2F2 !important;
+    color: #EF4444 !important;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    position: relative;
-    transition: color 0.3s ease;
 }
 
-.nav_section .main_menu_list > li > a::before {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 18px;
-    width: 0%;
-    height: 3px;
-    background: #ffffff; /* White underline on hover */
-    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    border-radius: 3px 3px 0 0;
+/* NAVIGATION LINKS — PERFECTLY CENTERED IN WHITE REEL */
+.main_menu_list {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 40px !important; 
 }
 
-.nav_section .main_menu_list > li:hover > a {
-    color: #ffffff !important; /* Keep white on hover */
-    opacity: 0.9;
-}
-
-.nav_section .main_menu_list > li:hover > a::before {
-    width: calc(100% - 36px);
-}
-
-/* REGISTER NOW BUTTON (WHITE PILL) */
-.btn_register_hero {
-    background: #ffffff !important;
-    color: #e4001c !important; /* Red text */
-    font-weight: 800 !important;
-    padding: 10px 24px !important; /* Shorter header, smaller button */
-    border-radius: 50px !important;
+.main_menu_list > li > a {
+    color: #1B2155 !important; 
+    font-weight: 700 !important;
+    font-size: 17px !important; 
     text-decoration: none !important;
-    font-size: 13px !important;
-    letter-spacing: 1px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    white-space: nowrap;
-    border: 2px solid transparent;
+    padding: 10px 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    transition: all 0.3s ease;
+    min-height: auto !important;
+    white-space: nowrap !important; 
 }
 
-.btn_register_hero:hover {
-    transform: translateY(-2px);
-    background: #f8f9fa !important;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+.main_menu_list > li > a:hover {
+    color: #111827 !important;
+    transform: none !important;
 }
 
-/* DROPDOWN LOGIC (WHITE BACKGROUND FOR MENUS) */
-.nav_section .main_menu_list > li.dropdown {
-    position: relative;
+/* HOVER GAP FIX — THE "BRIDGE" LOGIC */
+.main_menu_list > li.dropdown {
+    position: relative !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
 }
 
-.nav_section .main_menu_list > li.dropdown:hover > .dropdown-menu {
-    display: block !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: translateY(0) !important;
-}
-
-.nav_section .dropdown-menu {
-    background: rgba(255, 255, 255, 0.98) !important;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.2) !important;
-    border-radius: 12px !important;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.15) !important;
-    padding: 15px 0 !important;
-    min-width: 250px !important;
-    display: block; /* Use opacity/visibility for transition, block for presence */
-    opacity: 0;
-    visibility: hidden;
+.main_menu_list > li.dropdown::after {
+    content: '';
     position: absolute;
     top: 100%;
     left: 0;
-    transform: translateY(15px);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+    height: 70px; /* Stronger bridge gap for 100px header */
+    background: transparent;
     z-index: 1000;
 }
 
-/* BRIDGE TO PREVENT DROPDOWN DISAPPEARING ON HOVER GAP */
-.nav_section .main_menu_list > li.dropdown::after {
-    content: '';
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    height: 20px;
-    background: transparent;
-    z-index: 999;
+
+.dropdown-menu {
+    top: 100% !important;
+    margin-top: 0 !important; 
+    visibility: hidden;
+    opacity: 0;
+    display: block !important;
+    transition: all 0.3s ease;
+    border-top: 5px solid transparent;
+    z-index: 9999 !important; /* Top of everything */
 }
 
-.nav_section .dropdown-menu li a {
-    color: #444 !important;
-    padding: 12px 22px !important;
+/* HOVER STATE ENFORCEMENT — AGGRESSIVE SELECTORS */
+.master_mind_header li.dropdown:hover > .dropdown-menu,
+.master_mind_header li.dropdown:hover > .mega_menu_wrapper,
+li.dropdown:hover > .dropdown-menu {
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-top: 0 !important;
     display: block !important;
-    font-weight: 500 !important;
-    font-size: 14px !important;
-    text-transform: none !important;
-    transition: all 0.2s ease;
+    pointer-events: auto !important;
+}
+
+/* DROPDOWN NAVIGATION MENU — MEGA */
+.dropdown-menu.mega_menu_wrapper {
+    width: 1050px !important;
+    max-width: 95vw;
+    border: none !important;
+    border-radius: 20px !important;
+    box-shadow: 0 50px 100px rgba(0,0,0,0.2) !important;
+    padding: 0 !important;
+    overflow: hidden;
+    border-top: 4px solid #004efd !important;
+}
+
+.mega-menu-left-panel {
+    background-color: #ffffff;
+    padding: 45px !important;
+}
+
+.mega-menu-right-panel {
+    background: #004efd !important;
+    padding: 45px !important;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     position: relative;
     overflow: hidden;
 }
 
-.nav_section .dropdown-menu li a:hover {
-    background: linear-gradient(90deg, rgba(228, 0, 28, 0.08) 0%, transparent 100%) !important;
-    color: #e4001c !important;
-    padding-left: 28px !important;
-}
-
-.nav_section .dropdown-menu li a:hover::before {
+.mega-menu-right-panel::before {
     content: '';
     position: absolute;
-    left: 0;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* MEGA MENU CONTENT */
+.megamenu_item_modern {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 15px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.megamenu_item_modern:hover {
+    transform: translateX(5px);
+}
+
+.icon_box_modern {
+    width: 32px !important;
+    height: 32px !important;
+    background: #E8F2FF !important; 
+    border-radius: 6px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0;
+}
+
+.icon_box_modern img, .icon_box_modern i {
+    width: 14px !important;
+    font-size: 14px !important;
+    color: #0E50F2 !important;
+}
+
+.megamenu_item_modern .details h6 {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #1B2155 !important;
+    margin: 0 0 2px 0 !important;
+}
+
+.megamenu_item_modern .details p {
+    font-size: 12.5px !important;
+    color: #64748B !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+}
+
+/* STANDARD DROPDOWNS */
+.standard_dropdown {
+    min-width: 280px !important;
+    padding: 15px 0 !important;
+    border-radius: 12px !important;
+    border: 1px solid rgba(0,0,0,0.05) !important;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.1) !important;
+    background: #ffffff !important;
+}
+
+.standard_dropdown .dropdown-item {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    color: #1B2155 !important;
+    padding: 12px 25px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.standard_dropdown .dropdown-item:hover {
+    background: #F8FAFC !important;
+    color: #0E50F2 !important;
+    padding-left: 30px !important;
+}
+
+/* SUB-MENU OPENING LOGIC */
+.standard_dropdown .dropdown:hover > .dropdown-menu {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    left: 100% !important;
+    top: 0 !important;
+    margin-top: -15px !important;
+    margin-left: 5px !important;
+}
+
+/* CONTENT OVERLAP PROTECTION */
+.hero_section, 
+.page_breadcrumb_section, 
+.section_padding_top,
+.breadcrumb_section,
+.inner_page_wrapper {
+    padding-top: 220px !important; /* Critical: Header is ~140px tall */
+}
+
+/* STICKY HEADER */
+.header_sticky .header_top {
+    display: none;
+}
+
+.header_sticky .header_bottom {
+    position: fixed;
     top: 0;
-    height: 100%;
-    width: 4px;
-    background: #e4001c;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
 }
 
-/* DROPDOWN INDICATOR */
-.nav_section .main_menu_list > li.dropdown > a::after {
-    content: '\25BE'; /* native small down triangle to avoid broken boxes */
-    font-family: inherit;
-    font-weight: 700;
-    margin-left: 8px;
-    font-size: 12px;
+.btn_get_started {
+    background: transparent !important;
+    color: #1B2155 !important;
+    border: 1.5px solid rgba(0, 0, 0, 0.08) !important;
+    font-size: 13.5px !important;
+    font-weight: 800 !important;
+    padding: 14px 35px !important;
+    border-radius: 60px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Ticker Animation */
+.ticker-wrapper {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-content {
     display: inline-block;
-    transition: transform 0.3s ease;
+    padding-left: 100%;
+    animation: tickerSwipe 30s linear infinite;
 }
 
-.nav_section .main_menu_list > li.dropdown:hover > a::after {
-    transform: rotate(180deg);
+.ticker-content span {
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    display: inline-block;
 }
 
-/* MOBILE ADJUSTMENTS */
-@media (max-width: 991px) {
-    .nav_section {
-        clip-path: none !important;
-        margin-left: 0 !important;
-        padding-left: 20px !important;
-    }
-    .logo_section {
-        padding-right: 20px !important;
-    }
-    .main_menu {
-        display: none !important;
-    }
+@keyframes tickerSwipe {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
 }

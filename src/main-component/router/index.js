@@ -49,14 +49,9 @@ import PayPerClickServices from '../../pages/PayPerClickServices';
 import PayPerViewServices from '../../pages/PayPerViewServices';
 import Clients from '../../pages/Clients';
 
-// Admin Components
-import AdminLogin from '../Admin/AdminLogin';
-import AdminDashboard from '../Admin/AdminDashboard';
-import AdminAboutUs from '../Admin/AdminAboutUs';
-import AdminServices from '../Admin/AdminServices';
-import AdminHero from '../Admin/AdminHero';
-import AdminPopup from '../Admin/AdminPopup';
-import PrivateRoute from '../../components/PrivateRoute';
+// Admin Components (New Integrated Version)
+import AdminApp from '../../AdminPanel/App';
+
 
 
 
@@ -121,14 +116,7 @@ const AllRoute = () => {
           <Route path="/clients" element={<Clients />} />
 
           {/* Admin Routes */}
-          <Route path="/admin/login" element={<AdminLogin />} />
-          <Route path="/admin/dashboard" element={<PrivateRoute><AdminDashboard /></PrivateRoute>} />
-          <Route path="/admin/hero" element={<PrivateRoute><AdminHero /></PrivateRoute>} />
-          <Route path="/admin/popup" element={<PrivateRoute><AdminPopup /></PrivateRoute>} />
-          <Route path="/admin/about" element={<PrivateRoute><AdminAboutUs /></PrivateRoute>} />
-          <Route path="/admin/services" element={<PrivateRoute><AdminServices /></PrivateRoute>} />
-          <Route path="/admin" element={<AdminLogin />} />
-          
+          <Route path="/admin/*" element={<AdminApp />} />
 
 
 

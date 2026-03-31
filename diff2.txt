@@ -1,0 +1,74 @@
+﻿diff --git a/src/components/Header2/Header2.js b/src/components/Header2/Header2.js
+index 2b9bce2..50bede1 100644
+--- a/src/components/Header2/Header2.js
++++ b/src/components/Header2/Header2.js
+@@ -11,12 +11,12 @@ import icon8 from '../../images/clients/client_logo_9.webp'
+ import icon9 from '../../images/clients/client_logo_10.webp'
+ import icon10 from '../../images/avatar/avatar_7.webp'
+ import icon11 from '../../images/icons/icon_quote.svg'
+-import logo from '../../images/site_logo/site_logo_2.svg'
+-import logo2 from '../../images/site_logo/site_logo_3.svg'
++import logo from '../../images/hero/hero_main_logo_real.png'
+ import cases from '../../images/case/case_image_4.webp'
+ import MobileMenu from '../MobileMenu/MobileMenu'
++import '../header/MegaMenuModern.css'
+ 
+-const Header2 = (props) => {
++const Header3 = (props) => {
+ 
+     const [mobailActive, setMobailState] = useState(false);
+ 
+@@ -46,15 +46,21 @@ const Header2 = (props) => {
+ 
+     return (
+ 
+-        <header className="site_header site_header_2">
++        <header className="master_mind_header site_header site_header_3" style={{ paddingTop: '0px' }}>
++            <div className="header_top text-center">
++                <div className="ticker-wrapper">
++                    <div className="ticker-content">
++                        <span>Smart Solutions for Modern Challenges &nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp; Smart Solutions for Modern Challenges &nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp; Smart Solutions for Modern Challenges</span>
++                    </div>
++                </div>
++            </div>
+             <div className={`header_bottom stricky  ${isSticky ? 'stricked-menu stricky-fixed' : ''}`}>
+                 <div className="container">
+                     <div className="row align-items-center">
+                         <div className="col-xl-3 col-lg-2 col-5">
+                             <div className="site_logo">
+                                 <Link onClick={ClickHandler} className="site_link" to="/">
+-                                    <img src={logo} alt="Site Logo ΓÇô Techco ΓÇô IT Solutions & Technology, Business Consulting, Software Company Site Template" />
+-                                    <img src={logo2} alt="Site Logo ΓÇô Techco ΓÇô IT Solutions & Technology, Business Consulting, Software Company Site Template" />
++                                <img src={logo} alt="Colorato Global Logo" style={{ width: '250px', objectFit: 'contain' }} />
+                                 </Link>
+                             </div>
+                         </div>
+@@ -498,11 +504,6 @@ const Header2 = (props) => {
+                                                 <li><Link onClick={ClickHandler} to="/">Careers <small className="badge bg-danger-subtle text-danger">WeΓÇÖre Hiring</small></Link></li>
+                                             </ul>
+                                         </li>
+-                                        <li className="success-story-nav">
+-                                            <Link onClick={ClickHandler} to="/success-story" className="success-story-link">
+-                                                Success Story <span className="nav-badge-pulse">HOT</span>
+-                                            </Link>
+-                                        </li>
+                                         <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
+                                     </ul>
+                                 </div>
+@@ -516,7 +517,7 @@ const Header2 = (props) => {
+                                     </button>
+                                 </li>
+                                 <li>
+-                                    <Link onClick={ClickHandler} className="btn btn-primary" to="/pricing">
++                                    <Link onClick={ClickHandler} className="btn btn-light" to="/pricing">
+                                         <span className="btn_label" data-text="Get Started">Get Started</span>
+                                         <span className="btn_icon">
+                                             <i className="fa-solid fa-arrow-up-right"></i>
+@@ -544,4 +545,4 @@ const Header2 = (props) => {
+     )
+ }
+ 
+-export default Header2;
+\ No newline at end of file
++export default Header3;
+\ No newline at end of file

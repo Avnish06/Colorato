@@ -1,6 +1,6 @@
 import React from 'react';
 import './AnimatedLogo.css';
-import ColoratoLogo from '../../images/hero/colorato_logo_new.png';
+import ColoratoHeroLogo from '../../images/hero/hero_main_logo_real.png';
 
 const AnimatedLogo = ({ className = '', style = {} }) => {
     return (
@@ -27,7 +27,7 @@ const AnimatedLogo = ({ className = '', style = {} }) => {
 
                 {/* Colorato Image logo */}
                 <img
-                    src={ColoratoLogo}
+                    src={ColoratoHeroLogo}
                     alt="Colorato Global Innovations"
                     className="logo-image-main"
                 />

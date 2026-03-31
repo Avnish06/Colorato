@@ -9,7 +9,7 @@ const DynamicPopup = () => {
     useEffect(() => {
         const fetchPopupSettings = async () => {
             try {
-                const { data } = await axios.get('http://localhost:5000/api/settings');
+                const { data } = await axios.get('/api/settings');
                 if (data && data.popup && data.popup.isActive) {
                     // Check if it was already closed in this session to avoid annoyance
                     const wasClosed = sessionStorage.getItem('popupClosed');

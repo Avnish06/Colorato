@@ -22,7 +22,7 @@ const ServiceSinglePage = () => {
     useEffect(() => {
         const fetchService = async () => {
             try {
-                const { data } = await axios.get(`http://localhost:5000/api/services/${slug}`);
+                const { data } = await axios.get(`/api/services/${slug}`);
                 setServiceDetails(data);
                 setLoading(false);
             } catch (error) {

@@ -13,7 +13,7 @@ const AdminPopup = () => {
     });
     const [loading, setLoading] = useState(true);
 
-    const apiUrl = 'http://localhost:5000/api/settings';
+    const apiUrl = '/api/settings';
 
     useEffect(() => {
         const fetchSettings = async () => {
